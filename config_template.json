@@ -1,0 +1,32 @@
+{
+  "email": {
+    "sender_email": "",
+    "sender_password": "",
+    "receiver_email": ""
+  },
+  "wordpress": {
+    "enabled": false,
+    "label": "",
+    "site_url": "",
+    "username": "",
+    "app_password": "",
+    "site_id": "",
+    "history_days": 14
+  },
+  "note": {
+    "enabled": false,
+    "cookie_string": ""
+  },
+  "substack": {
+    "enabled": false,
+    "cookie_string": "",
+    "publication_url": ""
+  },
+  "adsense": {
+    "enabled": false,
+    "publisher_id": ""
+  },
+  "moshimo": {
+    "enabled": false
+  }
+}

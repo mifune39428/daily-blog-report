@@ -1,0 +1,10 @@
+# 個人の設定と実データは絶対にコミットしない
+config.json
+history.json
+report_preview.html
+daily_report.lock
+launchd_stdout.log
+launchd_stderr.log
+__pycache__/
+*.pyc
+.DS_Store
